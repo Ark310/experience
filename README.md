@@ -13,7 +13,7 @@
 
 ## 👋 Summary
 
-IT support and systems professional with **3+ years** across Tier 1/2 technical support, IT service delivery, business systems and project coordination, in retail technology (Apple), higher education (York University) and fintech software. I troubleshoot methodically across **macOS, Windows, iOS/iPadOS, Microsoft 365 and Google Workspace**, run SLA-driven queues of **1,000+ tickets**, lead CRM and VoIP rollouts, and then automate the repetitive parts with **Power Automate, Python and AI**. Outside the day job I ship real tools: 30+ repositories of automation, reporting and RAG systems, built with AI pair programmers (mostly Claude Code, some Codex).
+IT support and systems professional with **3+ years** across Tier 1/2 technical support, IT service delivery, business systems and project coordination, in retail technology (Apple), higher education (York University) and fintech software. I troubleshoot methodically across **macOS, Windows, iOS/iPadOS, Microsoft 365 and Google Workspace**, run SLA-driven queues of **1,000+ tickets**, lead CRM and VoIP rollouts, and then automate the repetitive parts with **Power Automate, Python and AI**. Outside the day job I ship real tools: 40 repositories of automation, reporting and RAG systems, built with AI pair programmers (mostly Claude Code, some Codex).
 
 ## ⚡ Highlights
 
@@ -76,6 +76,7 @@ timeline
 
 **Automation & AI**
 - Independently designed and set up **privacy-sensitive local AI infrastructure**, including RAG-based internal knowledge tools for confidential use cases; owned requirements, prototyping, testing, documentation and iteration with developers.
+- Built and shipped a **production, client-facing API** with deterministic checks and a fact-checked AI review step, deployed on **AWS EC2 (Windows Server) behind Cloudflare** with a hardened one-click installer and an admin app.
 - Lead AI enablement: identify practical use cases, build presentations and demos, mentor teams on adoption, translate operational needs into technical requirements, and secure stakeholder buy-in for AI-enabled workflows.
 - Build AI-, Python-, SQL-, REST- and Power Automate-based tooling plus Slack automations and connectors for reminders, reporting and repetitive tasks, reducing manual coordination across support and project work.
 - Research SaaS and emerging AI tools against business requirements (capabilities, integrations, data handling, security, cost) and present recommendations.
@@ -90,7 +91,7 @@ timeline
 - Maintain SOPs, runbooks, knowledge-base articles, user guides, status reports and audit-ready incident and change records.
 - Train new team members and users on support workflows, troubleshooting, platform use and escalation procedures.
 
-**Tools:** `JIRA / JSM` · `ServiceNow` · `Microsoft 365` · `Google Workspace` · `Slack` · `SQL` · `Python` · `PowerShell` · `Power Automate` · `Claude Code` · `Local LLMs / RAG` · `Remote support tools`
+**Tools:** `JIRA / JSM` · `ServiceNow` · `Microsoft 365` · `Google Workspace` · `Slack` · `SQL` · `Python` · `PowerShell` · `Power Automate` · `Claude Code` · `Local LLMs / RAG` · `FastAPI` · `AWS EC2` · `Cloudflare` · `Remote support tools`
 
 ### Business Systems Coordinator · York University
 *Educational & Employer Partnerships* · Markham, ON · **Nov 2024 – Nov 2025**
@@ -179,10 +180,10 @@ Course projects: Data Visualization in R and MATLAB · Dynamic Web App with Mong
 - **🎫 ITSM & Service Operations:** JIRA / Jira Service Management, ServiceNow, SLA Management, Incident & Service Request Management, Ticket Triage & Prioritization, Escalation Management, Root-Cause Analysis, Knowledge Management, UAT, Change Management, ITIL (in progress)
 - **🔐 Security & Compliance:** MDM & Configuration Profiles, Endpoint Security (patching, AV, encryption), Disk Encryption, AML / Regulatory Support, Privacy & Secure Data Handling, NIST CSF 2.0, ISO 27002, OWASP WSTG & CVSS, Ethical Hacking Fundamentals, SIEM Fundamentals, AODA Accessibility, PII Redaction
 - **⚡ Power Platform & Automation:** Power Automate (cloud), Power Automate Desktop, Power Platform (PL-900), Copilot Studio, Teams Integrations & Alerts, Slack Automations & Connectors, Excel Dashboards
-- **🤖 AI & LLMs:** Claude Code, OpenAI Codex, ChatGPT, RAG Pipelines, Hybrid Retrieval (BM25 + RRF), CrossEncoder Reranking, ChromaDB, Ollama / Local LLMs, QLoRA Fine-Tuning, Prompt Engineering, Agentic / Spec-Driven Workflows, Claude Code Plugins & Skills, Microsoft 365 Copilot, AI Enablement & Training, Base44
+- **🤖 AI & LLMs:** Claude Code, OpenAI Codex, ChatGPT, RAG Pipelines, Hybrid Retrieval (BM25 + RRF), CrossEncoder Reranking, ChromaDB, Ollama / Local LLMs, pgvector / HNSW, Multi-Agent Systems, MCP, LLM Answer Verification, Whisper / pyannote, QLoRA Fine-Tuning, Prompt Engineering, Agentic / Spec-Driven Workflows, Claude Code Plugins & Skills, Microsoft 365 Copilot, AI Enablement & Training, Base44
 - **⚙️ Automation & Scripting:** Python, PowerShell, Bash, Windows CMD, Playwright, Selenium, Chrome Extensions (MV3), REST APIs, PyInstaller Packaging
-- **📊 Data & Reporting:** SQL / T-SQL, SQL Server, SQLite, pandas & NumPy, openpyxl, Advanced Excel, Power BI, Dashboard Development, Matplotlib, Data Visualization (R, MATLAB), MongoDB, Kafka (fundamentals)
-- **💻 Software Development:** Java, JavaScript, TypeScript, C / C++, PHP, HTML & CSS, React, Next.js, FastAPI, Spring & Hibernate, PySide6 / Qt, Tkinter / CustomTkinter, .NET, pytest & TDD, Git & GitHub, Docker, VS Code
+- **📊 Data & Reporting:** SQL / T-SQL, SQL Server, PostgreSQL, SQLite, pandas & NumPy, openpyxl, Advanced Excel, Power BI, Dashboard Development, Matplotlib, Data Visualization (R, MATLAB), MongoDB, Kafka (fundamentals)
+- **💻 Software Development:** Java, JavaScript, TypeScript, C / C++, PHP, HTML & CSS, React, Next.js, FastAPI, Spring & Hibernate, PySide6 / Qt, Tkinter / CustomTkinter, C# / .NET / ASP.NET Core, pytest & TDD, Git & GitHub, Docker, VS Code
 - **📋 Project & Business Systems:** Project Coordination, Technology Rollouts, Requirements Gathering, Stakeholder & Vendor Management, RAID / Risk & Issue Tracking, Status Reporting, Meeting Facilitation & Minutes, Process Improvement, SaaS / Vendor Evaluation, Agile, Microsoft Project
 - **📚 Documentation & Training:** SOPs & Runbooks, Knowledge-Base Articles, Technical Writing, End-User Training, Presentations & Demos, Functional Specifications, Accessible Documentation (AODA)
 - **🤝 Professional Skills:** Customer Service, Clear Technical Communication, Problem Solving, Prioritization, Cross-Functional Collaboration, Ownership & Initiative, Coaching & Mentoring, Continuous Learning

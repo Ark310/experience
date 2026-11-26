@@ -124,6 +124,11 @@ Every skill from my resumes, grouped, with **where I actually used it**. “Port
 | CrossEncoder Reranking | Portfolio projects: AI & developer tools |
 | ChromaDB | Portfolio projects: AI & developer tools |
 | Ollama / Local LLMs | IT Project Coordinator · Datasoft Global Technologies; Portfolio projects: AI & developer tools |
+| pgvector / HNSW | Portfolio projects: AI & developer tools |
+| Multi-Agent Systems | Portfolio projects: AI & developer tools |
+| MCP | Portfolio projects: AI & developer tools |
+| LLM Answer Verification | Portfolio projects: AI & developer tools |
+| Whisper / pyannote | Portfolio projects: AI & developer tools |
 | QLoRA Fine-Tuning | Portfolio projects: AI & developer tools |
 | Prompt Engineering | IT Project Coordinator · Datasoft Global Technologies; Portfolio projects: AI & developer tools |
 | Agentic / Spec-Driven Workflows | Portfolio projects: AI & developer tools, automation, reporting & analytics |
@@ -152,6 +157,7 @@ Every skill from my resumes, grouped, with **where I actually used it**. “Port
 |---|---|
 | SQL / T-SQL | IT Project Coordinator · Datasoft Global Technologies; Portfolio projects: reporting & analytics |
 | SQL Server | Portfolio projects: reporting & analytics |
+| PostgreSQL | Portfolio projects: AI & developer tools |
 | SQLite | Portfolio projects: AI & developer tools, systems |
 | pandas & NumPy | Portfolio projects: reporting & analytics, automation |
 | openpyxl | Portfolio projects: automation, reporting & analytics |
@@ -179,7 +185,7 @@ Every skill from my resumes, grouped, with **where I actually used it**. “Port
 | Spring & Hibernate | Certifications, coursework & personal projects |
 | PySide6 / Qt | Portfolio projects: automation, reporting & analytics, AI & developer tools |
 | Tkinter / CustomTkinter | Portfolio projects: automation, reporting & analytics, AI & developer tools |
-| .NET | Portfolio projects: AI & developer tools |
+| C# / .NET / ASP.NET Core | Portfolio projects: AI & developer tools |
 | pytest & TDD | Portfolio projects: AI & developer tools, automation, reporting & analytics, documentation |
 | Git & GitHub | Portfolio projects: AI & developer tools, automation, reporting & analytics |
 | Docker | Certifications, coursework & personal projects |
