@@ -75,7 +75,7 @@ timeline
 - Support AML, security, regulatory and client governance requirements through accurate records, confidentiality and escalation of compliance concerns.
 
 **Automation & AI**
-- Took a privacy-sensitive **local RAG prototype** through measured R&D to a **production, client-facing API** with deterministic checks and a fact-checked AI review step, deployed on **AWS EC2 (Windows Server) behind Cloudflare** with a hardened one-click installer and an admin app.
+- Took a privacy-sensitive **AI prototype** through measured R&D to a **production, client-facing service** with deterministic checks and a fact-checked AI review step.
 - Independently designed and set up **privacy-sensitive local AI infrastructure** and RAG-based internal knowledge tools for confidential use cases; owned requirements, prototyping, testing, documentation and iteration with developers.
 - Lead AI enablement: identify practical use cases, build presentations and demos, mentor teams on adoption, translate operational needs into technical requirements, and secure stakeholder buy-in for AI-enabled workflows.
 - Build AI-, Python-, SQL-, REST- and Power Automate-based tooling plus Slack automations and connectors for reminders, reporting and repetitive tasks, reducing manual coordination across support and project work.
@@ -91,7 +91,7 @@ timeline
 - Maintain SOPs, runbooks, knowledge-base articles, user guides, status reports and audit-ready incident and change records.
 - Train new team members and users on support workflows, troubleshooting, platform use and escalation procedures.
 
-**Tools:** `JIRA / JSM` · `ServiceNow` · `Microsoft 365` · `Google Workspace` · `Slack` · `SQL` · `Python` · `PowerShell` · `Power Automate` · `Claude Code` · `Local LLMs / RAG` · `FastAPI` · `AWS EC2` · `Cloudflare` · `Remote support tools`
+**Tools:** `JIRA / JSM` · `ServiceNow` · `Microsoft 365` · `Google Workspace` · `Slack` · `SQL` · `Python` · `PowerShell` · `Power Automate` · `Claude Code` · `Local LLMs / RAG` · `Remote support tools`
 
 ### Business Systems Coordinator · York University
 *Educational & Employer Partnerships* · Markham, ON · **Nov 2024 – Nov 2025**
